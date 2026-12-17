@@ -1,0 +1,20 @@
+Set-Content -Path proyecto-raiz/config/config.example.php -Encoding utf8 -Value @'
+<?php
+
+return [
+    'db_host' => 'localhost',
+    'db_name' => 'timeup',
+    'db_user' => 'tu_usuario',
+    'db_pass' => 'tu_contrasena',
+];
+'@
+
+Set-Content -Path .gitignore -Encoding utf8 -Value @'
+proyecto-raiz/config/config.php
+.env
+*.log
+.DS_Store
+'@
+
+git add .gitignore proyecto-raiz/config/config.example.php
+git status --short
